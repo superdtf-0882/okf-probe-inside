@@ -1,0 +1,8 @@
+{
+  "project": "okf-probe",
+  "rootDirectory": ".",
+  "nodeVersion": "24.x",
+  "domains": [],
+  "environmentNames": ["VERCEL_GIT_COMMIT_SHA"],
+  "notShown": ["the production branch", "the linked repository", "the login in front of previews"]
+}
